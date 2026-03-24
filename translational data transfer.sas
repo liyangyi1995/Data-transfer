@@ -1,0 +1,43 @@
+﻿** Seq 1;
+libname adam314 'S:\stprog\impt314\studies\mpct012l\analysis\IB2025\data\adam' access=readonly;
+libname swim314 'S:\stprog\impt314\studies\mpct012l\analysis\EOP1_3L_ICML\tests\figures' access=readonly;
+libname stat 'S:\stprog\impt314\studies\mpct012l\analysis\IB2025\stats';
+proc sort data=swim314.f_swimmer_resp_2l3ln out=stat.resp_time (keep = subject RSTPT STATUS);
+    where RSTPT in ('Day 28' 'Day 84' 'Month 6');
+	by subject; run;
+proc sort data=adam314.adae out=stat.crs (keep = subject) nodupkey; 
+    where SAFFL = 'Y' and CART_CHT in ('CAR T Naïve' 'Relapse/Refractory') and AEDECOD = 'Cytokine release syndrome';
+	by subject; run;
+proc sort data=adam314.adae out=stat.icans (keep = subject) nodupkey; 
+    where SAFFL = 'Y' and CART_CHT in ('CAR T Naïve' 'Relapse/Refractory') and AEDECOD = 'Immune effector cell-associated neurotoxicity syndrome';
+	by subject; run;
+
+** Seq 2;
+libname adam314 'S:\stprog\impt314\studies\mpct012l\analysis\ICML2025\data\adam' access=readonly;
+libname swim314 'S:\stprog\impt314\studies\mpct012l\analysis\ICML2025\tests\figures' access=readonly;
+libname stat 'S:\stprog\impt314\studies\mpct012l\analysis\ICML2025\stats';
+proc sort data=swim314.f_swimmer_resp_2l3ln out=stat.resp_time (keep = subject RSTPT STATUS);
+    where RSTPT in ('Day 28' 'Day 84' 'Month 6');
+	by subject; run;
+proc sort data=adam314.adae out=stat.crs (keep = subject) nodupkey; 
+    where SAFFL = 'Y' and CART_CHT in ('CAR T Naïve' 'Relapse/Refractory') and AEDECOD = 'Cytokine release syndrome';
+	by subject; run;
+proc sort data=adam314.adae out=stat.icans (keep = subject) nodupkey; 
+    where SAFFL = 'Y' and CART_CHT in ('CAR T Naïve' 'Relapse/Refractory') and AEDECOD = 'Immune effector cell-associated neurotoxicity syndrome';
+	by subject; run;
+
+** Seq 3;
+libname adam314 'S:\stprog\impt314\studies\mpct012l\analysis\ICML2025\data\adam' access=readonly;
+libname stat 'S:\stprog\impt314\studies\mpct012l\analysis\ICML2025\stats';
+proc sort data=adam314.adae out=aesi (keep = subject  AETOXGRN); 
+   where TRTEMFL = 'Y' and SAFFL = 'Y' and CART_CHT in ('CAR T Naïve','Relapse/Refractory') and 
+         AEDECOD in ('Immune effector cell-associated neurotoxicity syndrome');
+   by subject;
+run;
+proc sort data=aesi out=aesi_a;
+   by subject descending AETOXGRN; run;
+data stat.icans_w_grade;
+   set aesi_a;
+   by subject;
+   if first.subject;
+run;
