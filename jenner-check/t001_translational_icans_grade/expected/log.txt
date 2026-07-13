@@ -1,0 +1,40 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA adae
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote adae (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adae
+
+
+NOTE: Read 10 rows from adae.
+NOTE: Wrote adae (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=adae
+
+NOTE: Read 10 rows from adae.
+NOTE: Wrote aesi (7 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=aesi
+
+NOTE: Read 7 rows from aesi.
+NOTE: Wrote aesi_a (7 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA icans_w_grade
+
+
+NOTE: Read 7 rows from aesi_a.
+NOTE: Wrote icans_w_grade (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=icans_w_grade
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables

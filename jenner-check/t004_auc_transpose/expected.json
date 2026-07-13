@@ -1,0 +1,20 @@
+{
+    "_captured_at": "2026-07-13T08:06:00Z",
+    "_captured_run_id": "r_2526ba4b0af64f858b68c566184e09d9",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Option OBS changed to 100.",
+        "NOTE: Wrote auc (7 rows, 3 columns).",
+        "NOTE: Wrote aucfinal (4 rows, 3 columns).",
+        "NOTE: PROC PRINT completed: 4 observations printed, 3 variables"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

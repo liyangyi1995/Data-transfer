@@ -1,0 +1,7 @@
+{
+    "bundle": "t003_ae_summary_crs_icans",
+    "source_file": "data_transfer_use.sas",
+    "source_blob_sha": "c60b2a743545d6cce8860a61e043984a694617ff",
+    "source_commit": "90cd0a66ff87cb80c78003a00fb9eadc59591c41",
+    "notes": "CRS/ICANS max-grade flag block: classify each AE (flagged_long), PROC SUMMARY nway class subject event_type max(AE_GRADE), split into crs_max / icans_max by event_type, merge into per-subject flags with grade formatting and a retain-driven final rename. rawr.ae libname (a proprietary study path) replaced by mocked WORK.ae in autoexec.sas; classify, summary, split and flag logic unchanged."
+}

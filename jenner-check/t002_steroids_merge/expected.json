@@ -1,0 +1,21 @@
+{
+    "_captured_at": "2026-07-13T08:02:00Z",
+    "_captured_run_id": "r_6d71acc0815a4a098e947ec2c835254f",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Option OBS changed to 100.",
+        "NOTE: Wrote ster (3 rows, 2 columns).",
+        "NOTE: Wrote dose (4 rows, 9 columns).",
+        "NOTE: Wrote result (3 rows, 8 columns).",
+        "NOTE: PROC PRINT completed: 3 observations printed, 8 variables"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}
