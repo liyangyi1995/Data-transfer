@@ -1,0 +1,7 @@
+{
+    "bundle": "t005_bulky_flag_sql",
+    "source_file": "excel_dataset.sas",
+    "source_blob_sha": "686bb0f5ee2c055cbb61b64c0d6eacdb3f1705c7",
+    "source_commit": "90cd0a66ff87cb80c78003a00fb9eadc59591c41",
+    "notes": "Bulky-disease PROC SQL block: per subject, max over lesions of the larger of the two diameters (nested max(max(...))) with a CASE that flags Yes at >= 5, grouped by subject. rawr.TU_tlb libname (a proprietary study path) replaced by mocked WORK.TU_tlb in autoexec.sas; the nested max() and CASE logic are unchanged."
+}

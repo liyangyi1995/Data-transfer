@@ -1,0 +1,7 @@
+{
+    "bundle": "t001_translational_icans_grade",
+    "source_file": "translational data transfer.sas",
+    "source_blob_sha": "5efc04e6adbe619cd446099dd465198e7ae42f66",
+    "source_commit": "90cd0a66ff87cb80c78003a00fb9eadc59591c41",
+    "notes": "Seq 3 block: highest-grade ICANS per subject. Filters adam314.adae on TRTEMFL/SAFFL/CART_CHT/AEDECOD, sorts descending AETOXGRN, takes first.subject. The read-only adam314 libname (a proprietary study path) is replaced by a mocked WORK.adae in autoexec.sas with 10 rows shaped to the columns the block reads; the filter, descending sort, and first.subject logic are unchanged. The out=(keep=) list was widened to include the WHERE-referenced columns."
+}

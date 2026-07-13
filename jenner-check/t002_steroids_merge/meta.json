@@ -1,0 +1,7 @@
+{
+    "bundle": "t002_steroids_merge",
+    "source_file": "steroids.sas",
+    "source_blob_sha": "bbb427e8608f94897b4d9ca7e4c24b46d2e0ec8b",
+    "source_commit": "90cd0a66ff87cb80c78003a00fb9eadc59591c41",
+    "notes": "Full steroids.sas pipeline end to end: filter safety-population subjects, nodupkey sort, filter qualifying concomitant meds (glucocorticoids excl. triamcinolone, or tocilizumab) with date9. parsing, merge if a and b, keep meds starting on/after infusion date, label and PROC PRINT. adam314.adcm and rawr.cm libnames (proprietary study paths) replaced by mocked WORK.adcm / WORK.cm in autoexec.sas; all filter, date-parse, merge and label logic unchanged."
+}

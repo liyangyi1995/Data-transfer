@@ -1,0 +1,8 @@
+
+  Obs   subject  AETOXGRN            CART_CHT                                                 AEDECOD  TRTEMFL  SAFFL
+-----  --------  --------  ------------------  ------------------------------------------------------  -------  -----
+    1  591-0101         3  CAR T Naïve         Immune effector cell-associated neurotoxicity syndrome  Y        Y
+    2  591-0102         4  Relapse/Refractory  Immune effector cell-associated neurotoxicity syndrome  Y        Y
+    3  591-0103         2  CAR T Naïve         Immune effector cell-associated neurotoxicity syndrome  Y        Y
+    4  591-0104         3  Relapse/Refractory  Immune effector cell-associated neurotoxicity syndrome  Y        Y
+

@@ -1,0 +1,7 @@
+{
+    "bundle": "t004_auc_transpose",
+    "source_file": "data_transfer_use.sas",
+    "source_blob_sha": "c60b2a743545d6cce8860a61e043984a694617ff",
+    "source_commit": "90cd0a66ff87cb80c78003a00fb9eadc59591c41",
+    "notes": "AUC/CMAX PK block: filter adam314.adpp to AUCLAST and CMAX, PROC TRANSPOSE (by subject, id PARAMCD, var PPORRES) to one row per subject with a column each. adam314.adpp libname (a proprietary study path) replaced by mocked WORK.adpp in autoexec.sas; filter, transpose and keep unchanged."
+}

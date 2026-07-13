@@ -1,0 +1,42 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA adpp
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote adpp (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA auc
+
+
+NOTE: Read 8 rows from adpp.
+NOTE: Wrote auc (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=auc
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_2526ba4b0af64f858b68c566184e09d9/work/b5207ac5-5eef-4914-bef7-fe83470af5bf/auc_t.avro.
+NOTE: DATA auc_t
+
+
+NOTE: Read 4 rows from auc_t.
+NOTE: Wrote auc_t (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA aucfinal
+
+
+NOTE: Read 4 rows from auc_t.
+NOTE: Wrote aucfinal (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=aucfinal
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
